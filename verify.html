@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Verify Email — Ikorodu YSA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <a class="brand" href="index.html">Ikorodu YSA</a>
+
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>☰</button>
+
+  <nav class="nav" data-nav>
+    <a href="activities.html">Activities</a> <a href="my-registrations.html">My Registrations</a> <a href="admin.html">Admin</a> <button id="logoutBtn" class="btn ghost" type="button">Logout</button>
+  </nav>
+</header>
+
+
+  <main class="container">
+    <section class="card">
+      <h1>Verify your email</h1>
+      <p class="muted">
+        To access Activities, please verify your email address. If you didn’t get the email, resend it below.
+      </p>
+
+      <div class="form">
+        <button id="resendBtn" class="btn" type="button">Resend verification email</button>
+        <button id="refreshBtn" class="btn ghost" type="button">I have verified — Refresh</button>
+        <p id="msg" class="muted"></p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module">
+    import { initNav } from "./js/nav.js";
+    initNav();
+  </script>
+  <script type="module" src="js/verify.js"></script>
+</body>
+</html>

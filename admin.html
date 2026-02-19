@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Ikorodu YSA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <a class="brand" href="index.html">Ikorodu YSA</a>
+
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>☰</button>
+
+  <nav class="nav" data-nav>
+    <a href="activities.html">Activities</a> <a href="my-registrations.html">My Registrations</a> <a href="admin.html" class="active">Admin</a> <button id="logoutBtn" class="btn ghost" type="button">Logout</button>
+  </nav>
+</header>
+
+
+  <main class="container">
+    <section class="card">
+      <h1>Admin Dashboard</h1>
+      <p class="muted">Only admins can create/edit activities and export registrations.</p>
+      <p id="adminStatus" class="muted"></p>
+    </section>
+
+    <section class="card" style="margin-top:14px;">
+      <h2>Create Activity</h2>
+      <form id="activityForm" class="form">
+        <div class="form-row">
+          <label>Title</label>
+          <input class="input" name="title" required />
+        </div>
+
+        <div class="form-row">
+          <label>Category</label>
+          <select class="input" name="category" required>
+            <option value="">Select</option>
+            <option>Summit</option>
+            <option>Institute</option>
+            <option>Service</option>
+            <option>Sports</option>
+            <option>Temple Trip</option>
+            <option>Career</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label>Location</label>
+          <input class="input" name="location" required />
+        </div>
+
+        <div class="form-row">
+          <label>Date</label>
+          <input class="input" name="date" type="date" required />
+        </div>
+
+        <div class="form-row">
+          <label>Description</label>
+          <textarea class="input" name="description" rows="4" required></textarea>
+        </div>
+
+        <div class="form-row">
+          <label>Requirements (one per line)</label>
+          <textarea class="input" name="requirements" rows="5"></textarea>
+        </div>
+
+        <div class="form-row">
+          <label style="display:flex; align-items:center; gap:10px;">
+            <input type="checkbox" name="requiresRegistration" />
+            Requires registration
+          </label>
+        </div>
+
+        <button class="btn" type="submit">Create activity</button>
+        <p id="createMsg" class="muted"></p>
+      </form>
+    </section>
+
+    <section class="card" style="margin-top:14px;">
+      <div class="row-between">
+        <h2>Registrations</h2>
+        <button id="exportBtn" class="btn" type="button">Export CSV</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="table" id="regTable">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Activity</th>
+              <th>Name</th>
+              <th>Gender</th>
+              <th>Age</th>
+              <th>Ward</th>
+              <th>Phone</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <p id="regMsg" class="muted"></p>
+    </section>
+  </main>
+
+  <script type="module">
+    import { initNav } from "./js/nav.js";
+    initNav();
+  </script>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

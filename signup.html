@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Account — Ikorodu YSA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <a class="brand" href="index.html">Ikorodu YSA</a>
+
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>☰</button>
+
+  <nav class="nav" data-nav>
+    <a href="activities.html">Activities</a> <a href="my-registrations.html">My Registrations</a> <a href="admin.html">Admin</a> <a href="login.html" class="btn ghost">Login</a>
+  </nav>
+</header>
+
+
+  <main class="container">
+    <section class="card">
+      <h1>Create account</h1>
+      <p class="muted">Sign up to view activities and register. Please verify your email after signup.</p>
+
+      <form id="signupForm" class="form">
+        <div class="form-row">
+          <label>Full name</label>
+          <input class="input" name="fullName" autocomplete="name" required />
+        </div>
+
+        <div class="form-row">
+          <label>Email</label>
+          <input class="input" name="email" type="email" autocomplete="email" required />
+        </div>
+
+        <div class="form-row">
+          <label>Password</label>
+          <input class="input" name="password" type="password" minlength="6" required />
+          <small class="muted">Minimum 6 characters.</small>
+        </div>
+
+        <div class="form-row">
+          <label>Confirm password</label>
+          <input class="input" name="confirmPassword" type="password" minlength="6" required />
+        </div>
+
+        <button class="btn" type="submit">Create account</button>
+        <p id="msg" class="muted"></p>
+
+        <p class="muted" style="margin:0;">
+          Already have an account?
+          <a href="login.html" style="text-decoration: underline; text-underline-offset: 4px;">Login</a>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module">
+    import { initNav } from "./js/nav.js";
+    initNav();
+  </script>
+  <script type="module" src="js/signup.js"></script>
+</body>
+</html>

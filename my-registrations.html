@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Registrations — Ikorodu YSA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <a class="brand" href="index.html">Ikorodu YSA</a>
+
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>☰</button>
+
+  <nav class="nav" data-nav>
+    <a href="activities.html">Activities</a> <a href="my-registrations.html" class="active">My Registrations</a> <a href="admin.html">Admin</a> <button id="logoutBtn" class="btn ghost" type="button">Logout</button>
+  </nav>
+</header>
+
+
+  <main class="container">
+    <section class="hero">
+      <h1>My Registrations</h1>
+      <p class="muted">Only registrations linked to your account will appear here.</p>
+    </section>
+
+    <section class="card" style="margin-top:14px;">
+      <div class="table-wrap">
+        <table class="table" id="myRegTable">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Activity</th>
+              <th>Name</th>
+              <th>Ward</th>
+              <th>Phone</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <p id="msg" class="muted"></p>
+    </section>
+  </main>
+
+  <script type="module">
+    import { initNav } from "./js/nav.js";
+    initNav();
+  </script>
+  <script type="module" src="js/my-registrations.js"></script>
+</body>
+</html>

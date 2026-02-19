@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Activity — Ikorodu YSA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <a class="brand" href="index.html">Ikorodu YSA</a>
+
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>☰</button>
+
+  <nav class="nav" data-nav>
+    <a class="brand" href="index.html">Home</a>
+    <a href="activities.html">Activities</a> <a href="my-registrations.html">My Registrations</a> <a href="admin.html">Admin</a> <button id="logoutBtn" class="btn ghost" type="button">Logout</button>
+  </nav>
+</header>
+
+
+  <main class="container">
+    <a class="backlink" href="activities.html">← Back</a>
+
+    <section id="details" class="card"></section>
+
+    <section class="card" style="margin-top:14px;">
+      <h2>Register</h2>
+      <p class="muted">Registration is saved to your account (one registration per activity).</p>
+
+      <form id="regForm" class="form">
+        <div class="form-row">
+          <label>Full name</label>
+          <input class="input" name="fullName" required />
+        </div>
+
+        <div class="form-row">
+          <label>Gender</label>
+          <select class="input" name="gender" required>
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label>Age range</label>
+          <select class="input" name="ageRange" required>
+            <option value="">Select</option>
+            <option>18–21</option>
+            <option>22–25</option>
+            <option>26–30</option>
+            <option>31–35</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label>Ward/Branch</label>
+          <input class="input" name="ward" required />
+        </div>
+
+        <div class="form-row">
+          <label>Phone (WhatsApp)</label>
+          <input class="input" name="phone" placeholder="+234..." required />
+        </div>
+
+        <button class="btn" type="submit">Submit Registration</button>
+        <p id="msg" class="muted"></p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module">
+    import { initNav } from "./js/nav.js";
+    initNav();
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

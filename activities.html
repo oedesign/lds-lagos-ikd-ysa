@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Activities — Ikorodu YSA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <a class="brand" href="index.html">Ikorodu YSA</a>
+
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>☰</button>
+
+  <nav class="nav" data-nav>
+    <a class="brand" href="index.html">Home</a>
+    <a href="activities.html" class="active">Activities</a> <a href="my-registrations.html">My Registrations</a> <a href="admin.html">Admin</a> <button id="logoutBtn" class="btn ghost" type="button">Logout</button>
+  </nav>
+</header>
+
+
+  <main class="container">
+    <section class="hero">
+      <h1>YSA Activities & Programmes</h1>
+      <p class="muted">Browse upcoming events and register where required.</p>
+    </section>
+
+    <section class="toolbar">
+      <input id="search" class="input" placeholder="Search..." />
+      <select id="category" class="input">
+        <option value="all">All Categories</option>
+        <option value="Summit">Summit</option>
+        <option value="Institute">Institute</option>
+        <option value="Service">Service</option>
+        <option value="Sports">Sports</option>
+        <option value="Temple Trip">Temple Trip</option>
+        <option value="Career">Career</option>
+      </select>
+    </section>
+
+    <section id="list" class="grid"></section>
+  </main>
+
+  <script type="module">
+    import { initNav } from "./js/nav.js";
+    initNav();
+  </script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reset Password — Ikorodu YSA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+<header class="site-header">
+  <a class="brand" href="index.html">Ikorodu YSA</a>
+
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>☰</button>
+
+  <nav class="nav" data-nav>
+    <a href="activities.html">Activities</a> <a href="my-registrations.html">My Registrations</a> <a href="admin.html">Admin</a> <a href="login.html" class="btn ghost">Login</a>
+  </nav>
+</header>
+
+
+  <main class="container">
+    <section class="card">
+      <h1>Reset password</h1>
+      <p class="muted">Enter your email. We’ll send you a password reset link.</p>
+
+      <form id="resetForm" class="form">
+        <div class="form-row">
+          <label>Email</label>
+          <input class="input" name="email" type="email" required />
+        </div>
+
+        <button class="btn" type="submit">Send reset link</button>
+        <p id="msg" class="muted"></p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module">
+    import { initNav } from "./js/nav.js";
+    initNav();
+  </script>
+  <script type="module" src="js/reset.js"></script>
+</body>
+</html>
